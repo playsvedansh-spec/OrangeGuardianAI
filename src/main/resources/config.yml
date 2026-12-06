@@ -1,0 +1,13 @@
+
+discord:
+  enabled: false
+  webhook-url: ""
+  alerts: true
+
+alerts:
+  rare-ore-limit: 8
+
+settings:
+  log-player-joins: true
+  log-player-leaves: true
+  automatic-bans: false
