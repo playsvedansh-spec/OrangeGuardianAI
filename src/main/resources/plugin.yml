@@ -1,0 +1,17 @@
+
+name: OrangeGuardian
+version: 1.0.0
+main: com.orangemc.orangeguardian.OrangeGuardian
+api-version: '1.21'
+author: OrangeMC
+description: OrangeGuardian AI server monitoring
+
+commands:
+  og:
+    description: OrangeGuardian admin commands
+    usage: /og
+
+permissions:
+  orangeguardian.admin:
+    description: Access to OrangeGuardian commands
+    default: op
